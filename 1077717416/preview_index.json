@@ -1,7 +1,7 @@
 {
   "qq_number": "3790593701",
   "group_number": "1077717416",
-  "updated_at": "2026-09-21T13:53:48+00:00",
+  "updated_at": "2026-11-09T17:11:58+00:00",
   "skins": [
     {
       "name": "拾月の陆景和",
@@ -34,6 +34,13 @@
       "thumb": "拾月の素月迎秋.bds_py_26_light_thumb.png",
       "full": "拾月の素月迎秋.bds_py_26_light_thumb.png",
       "file_id": "331e8817e17cfb75c16e30b5a8a2ace2"
+    },
+    {
+      "name": "拾月の魂渡忘川",
+      "file": "拾月の魂渡忘川.bds",
+      "thumb": "拾月の魂渡忘川.bds_py_26_light_thumb.png",
+      "full": "拾月の魂渡忘川.bds_py_26_light_thumb.png",
+      "file_id": "f9178a7a8a5b3d82390baded7d13d36e"
     }
   ]
 }
